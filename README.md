@@ -1,0 +1,1 @@
+# ambiente_configuracao_rust_com_docker
