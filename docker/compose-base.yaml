@@ -1,0 +1,7 @@
+# docker/compose-base.yaml
+networks:
+  rust-network:
+    driver: bridge
+
+volumes:
+  cargo-cache: # Persiste o download das bibliotecas

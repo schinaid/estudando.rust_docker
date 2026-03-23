@@ -1,0 +1,23 @@
+{
+    "name": "Rust Modular Environment",
+    "dockerComposeFile": [
+        "../docker-compose.yaml"
+    ],
+    "service": "rust-app",
+    "workspaceFolder": "/home/developer/app",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "rust-lang.rust-analyzer",
+                "tamasfe.even-better-toml",
+                "serayuzgur.crates",
+                "vadimcn.vscode-lldb"
+            ],
+            "settings": {
+                "rust-analyzer.checkOnSave.command": "clippy"
+            }
+        }
+    },
+    "remoteUser": "developer",
+    "postCreateCommand": "cargo --version" 
+}

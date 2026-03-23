@@ -1,0 +1,9 @@
+# docker-compose.yaml
+include:
+  - docker/compose-base.yaml
+  - docker/compose-dev.yaml
+
+services:
+  rust-app:
+    env_file:
+      - .env

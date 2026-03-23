@@ -1,0 +1,17 @@
+# docker/compose-dev.yaml
+services:
+  rust-app:
+    stdin_open: true # docker run -i
+    tty: true
+    build:
+      context: ..
+      dockerfile: docker/app.Dockerfile
+    volumes:
+      - ..:/home/developer/app:cached
+      - cargo-cache:/usr/local/cargo/registry
+    networks:
+      - rust-network
+    security_opt:
+      - no-new-privileges:true # Segurança extra
+    cap_drop:
+      - ALL # Remove todas as permissões de kernel desnecessárias
